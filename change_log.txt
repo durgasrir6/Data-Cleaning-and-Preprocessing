@@ -1,0 +1,11 @@
+VEDA TECHNOLOGY - DATA CLEANING CHANGE LOG
+=======================================================
+
+1. Age: 177 missing values filled with median (28.0)
+2. Cabin: 687 missing values replaced with 'Unknown'
+3. Embarked: 2 missing values filled with mode (S)
+4. Duplicates: No duplicate rows found
+5. Extra Spaces: Removed extra leading/trailing spaces from 2 values
+6. Text Consistency: Standardized 'Sex' to lowercase and 'Embarked' to uppercase
+7. Data Types: Verified and converted numerical columns to numeric data types
+8. Date Format: No date column is available in the Titanic dataset; therefore no date conversion was required
