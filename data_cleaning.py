@@ -1,7 +1,6 @@
 import pandas as pd
 
 # ==========================================
-# VEDA TECHNOLOGY - DATA CLEANING PROJECT
 # Dataset: Titanic
 # ==========================================
 
