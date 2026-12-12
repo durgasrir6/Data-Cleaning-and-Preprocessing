@@ -1,4 +1,4 @@
-VEDA TECHNOLOGY - DATA CLEANING CHANGE LOG
+ DATA CLEANING CHANGE LOG
 =======================================================
 
 1. Age: 177 missing values filled with median (28.0)
